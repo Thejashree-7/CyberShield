@@ -1,0 +1,960 @@
+
+/* CYBERSHIELD - CYBER CRIME AWARENESS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #020b1c;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #041329;
+    border-bottom: 2px solid #00cfff;
+    box-shadow: 0 0 20px #003b70;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 5%;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #00d9ff;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #d7e8ff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00d9ff;
+    text-shadow: 0 0 10px #00d9ff;
+}
+
+.safe-btn {
+    text-decoration: none;
+    color: #00d9ff;
+    border: 1px solid #00d9ff;
+    padding: 12px 22px;
+    border-radius: 30px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.safe-btn:hover {
+    background: #00d9ff;
+    color: #020b1c;
+    box-shadow: 0 0 20px #00d9ff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 5%;
+    gap: 40px;
+    min-height: 520px;
+    background:
+        radial-gradient(circle at 75% 50%, #06376a 0%, #020b1c 55%);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    display: inline-block;
+    color: #00d9ff;
+    border: 1px solid #007ca8;
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 75px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00cfff;
+    text-shadow: 0 0 20px #006bff;
+}
+
+.hero h2 {
+    color: #d5e7ff;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.description {
+    color: #a9c2e0;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    text-decoration: none;
+    background: linear-gradient(90deg, #00d9ff, #008cff);
+    color: #020b1c;
+    padding: 16px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    box-shadow: 0 0 25px #00cfff;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    text-decoration: none;
+    color: white;
+    border: 1px solid #008cff;
+    padding: 16px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background: #06376a;
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 20px;
+    border: 1px solid #007cff;
+    box-shadow: 0 0 35px #004c99;
+}
+
+/* FEATURE CARDS */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 30px 5% 70px;
+}
+
+.feature-card {
+    background: linear-gradient(145deg, #071b36, #020b1c);
+    border: 1px solid #008cff;
+    border-radius: 18px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #004c99;
+    border-color: #00d9ff;
+}
+
+.feature-card h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+
+.feature-card p {
+    color: #a9c2e0;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.feature-card a {
+    color: #00d9ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.feature-card a:hover {
+    text-shadow: 0 0 10px #00d9ff;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #041329;
+    border-top: 1px solid #007cff;
+    color: #a9c2e0;
+    line-height: 2;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .features {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .hero-image {
+        max-width: 100%;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+}
+
+/* SCROLL ANIMATION */
+
+.feature-card {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.feature-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* CYBER CRIME SECTION */
+
+.crime-section {
+    padding: 80px 6%;
+    background: #030e20;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-tag {
+    color: #00d9ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 span {
+    color: #00d9ff;
+}
+
+.section-heading > p:last-child {
+    color: #a9c2e0;
+    line-height: 1.7;
+}
+
+.crime-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.crime-card {
+    background: linear-gradient(145deg, #0a1d38, #041025);
+    border: 1px solid #123c65;
+    padding: 30px;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.crime-card:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 25px #003b70;
+}
+
+.crime-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.crime-card h3 {
+    color: #00d9ff;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.crime-card p {
+    color: #b3c7df;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.crime-label {
+    display: inline-block;
+    font-size: 12px;
+    color: #00d9ff;
+    background: #082744;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+@media (max-width: 900px) {
+    .crime-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .crime-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+}
+
+
+/* PREVENTION SECTION */
+
+.prevention-section {
+    padding: 80px 6%;
+    background: #020b1c;
+}
+
+.prevention-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.prevention-card {
+    padding: 35px;
+    background: linear-gradient(145deg, #071b36, #030d20);
+    border: 1px solid #123c65;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.prevention-card:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 25px #004c99;
+}
+
+.prevention-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.prevention-card h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.prevention-card p {
+    color: #a9c2e0;
+    line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+    .prevention-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .prevention-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* WHAT TO DO SECTION */
+
+.response-section {
+    padding: 80px 6%;
+    background: #030e20;
+}
+
+.response-container {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    gap: 20px;
+}
+
+.response-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 28px;
+    background: linear-gradient(145deg, #071b36, #030d20);
+    border: 1px solid #123c65;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.response-card:hover {
+    border-color: #00d9ff;
+    transform: translateX(8px);
+    box-shadow: 0 0 20px #003b70;
+}
+
+.step-number {
+    min-width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #062c4d;
+    border: 1px solid #00d9ff;
+    border-radius: 12px;
+    color: #00d9ff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.response-card h3 {
+    color: #00d9ff;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.response-card p {
+    color: #a9c2e0;
+    line-height: 1.8;
+}
+
+.response-action {
+    margin: 50px auto 0;
+    padding: 40px;
+    max-width: 900px;
+    text-align: center;
+    background: #071b36;
+    border: 1px solid #007cff;
+    border-radius: 20px;
+}
+
+.response-action h3 {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.response-action p {
+    color: #a9c2e0;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.response-action a {
+    display: inline-block;
+    text-decoration: none;
+    color: #020b1c;
+    background: #00d9ff;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.response-action a:hover {
+    box-shadow: 0 0 20px #00d9ff;
+}
+
+.response-action .helpline {
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+.helpline span {
+    color: #00d9ff;
+    font-size: 25px;
+}
+
+@media (max-width: 550px) {
+    .response-card {
+        flex-direction: column;
+    }
+
+    .response-action {
+        padding: 25px;
+    }
+}
+
+/* CYBER SECURITY QUIZ */
+
+.quiz-section {
+    padding: 80px 6%;
+    background: #020b1c;
+}
+
+.quiz-box {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    background: linear-gradient(145deg, #071b36, #030d20);
+    border: 1px solid #007cff;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #002b55;
+}
+
+.quiz-top {
+    display: flex;
+    justify-content: space-between;
+    color: #00d9ff;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #102742;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: #00d9ff;
+    transition: 0.4s;
+}
+
+#question {
+    font-size: 24px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.answer-list {
+    display: grid;
+    gap: 15px;
+}
+
+.answer-btn {
+    background: #071b36;
+    border: 1px solid #17466c;
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.answer-btn:hover:not(:disabled) {
+    border-color: #00d9ff;
+    background: #0b2c4b;
+}
+
+.answer-btn:disabled {
+    cursor: default;
+}
+
+.answer-btn.correct {
+    background: #06452f;
+    border-color: #00ff9d;
+}
+
+.answer-btn.wrong {
+    background: #4b1724;
+    border-color: #ff526f;
+}
+
+#feedback {
+    margin-top: 20px;
+    line-height: 1.6;
+    color: #00d9ff;
+}
+
+#next-btn,
+#restart-btn {
+    margin-top: 25px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #00d9ff;
+    color: #020b1c;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#next-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.quiz-result {
+    text-align: center;
+    font-size: 25px;
+    color: #00d9ff;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+@media (max-width: 550px) {
+    .quiz-box {
+        padding: 25px;
+    }
+
+    #question {
+        font-size: 20px;
+    }
+}
+
+/* REPORT CYBERCRIME SECTION */
+
+.report-section {
+    padding: 80px 6%;
+    background: #030e20;
+}
+
+.report-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.report-card {
+    padding: 35px;
+    text-align: center;
+    background: linear-gradient(145deg, #071b36, #030d20);
+    border: 1px solid #123c65;
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.report-card:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 25px #004c99;
+}
+
+.report-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.report-card h3 {
+    color: #00d9ff;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.report-card p {
+    color: #a9c2e0;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.report-card a {
+    display: inline-block;
+    color: #020b1c;
+    background: #00d9ff;
+    padding: 13px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.report-card a:hover {
+    box-shadow: 0 0 20px #00d9ff;
+}
+
+.helpline-number {
+    color: #00d9ff;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.report-warning {
+    margin-top: 40px;
+    padding: 30px;
+    background: #101c32;
+    border: 1px solid #007cff;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.report-warning h3 {
+    color: #00d9ff;
+    margin-bottom: 15px;
+}
+
+.report-warning p {
+    color: #a9c2e0;
+    line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+    .report-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .report-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CYBERSHIELD FINAL POLISH */
+
+html {
+    scroll-padding-top: 90px;
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    animation: fadeInLeft 1s ease;
+}
+
+.hero-image {
+    animation: fadeInRight 1.2s ease;
+}
+
+.hero-image img {
+    transition: 0.5s;
+}
+
+.hero-image img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 50px #00cfff;
+}
+
+.logo {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logo:hover {
+    text-shadow: 0 0 20px #00d9ff;
+}
+
+.crime-card,
+.prevention-card,
+.report-card,
+.response-card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.section-heading {
+    animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #00d9ff;
+    outline-offset: 4px;
+}
+
+/* SMALL SCREEN NAVIGATION */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
+/* Cyber Awareness Video Section */
+.video-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: #ffffff;
+}
+
+.video-section h2 {
+    font-size: 35px;
+    color: #00e5ff;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px #00e5ff;
+}
+
+.video-section p {
+    color: #cbd5e1;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.video-container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 5px;
+    border: 2px solid #00e5ff;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.3);
+    overflow: hidden;
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    background: #000;
+}
+
+.video-section h3 {
+    color: #00e5ff;
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .video-section h2 {
+        font-size: 27px;
+    }
+
+    .video-section {
+        padding: 50px 15px;
+    }
+}
